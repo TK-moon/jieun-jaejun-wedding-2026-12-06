@@ -37,6 +37,7 @@ export const WEDDING_INFO = {
       bank: '',
       number: '',
       holder: '',
+      kakaoPayUrl: '',
     },
   },
   bride: {
@@ -72,6 +73,7 @@ export const WEDDING_INFO = {
       bank: '',
       number: '',
       holder: '',
+      kakaoPayUrl: '',
     },
   },
   ceremony: dayjs.tz('2026-12-06 14:00', 'YYYY-MM-DD HH:mm', DEFAULT_TIME_ZONE).toDate(),
