@@ -1,11 +1,5 @@
 import { DEFAULT_TIME_ZONE, dayjs } from '../lib/dayjs';
 
-/**
- * @TODO 임시 전화번호
- * 실제 전화번호로 변경 필요
- */
-const PLACEHOLDER_PHONE = '010-0000-0000';
-
 export const WEDDING_INFO = {
   groom: {
     name: {
@@ -19,7 +13,7 @@ export const WEDDING_INFO = {
     parents: {
       father: {
         name: '전윤구',
-        phone: PLACEHOLDER_PHONE,
+        phone: '',
         account: {
           bank: '',
           number: '',
@@ -28,7 +22,7 @@ export const WEDDING_INFO = {
       },
       mother: {
         name: '이경아',
-        phone: PLACEHOLDER_PHONE,
+        phone: '',
         account: {
           bank: '',
           number: '',
