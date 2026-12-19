@@ -1,7 +1,6 @@
 import type { FC } from 'react';
 import { BannerSection } from './sections/BannerSection';
 import { ClosingSection } from './sections/ClosingSection';
-import { ContactSection } from './sections/ContactSection';
 import { GallerySection } from './sections/GallerySection';
 import { GreetingSection } from './sections/GreetingSection';
 import { PhotoGiftSection } from './sections/PhotoGiftSection';
@@ -16,7 +15,6 @@ const HomeMain: FC<Props> = () => {
       <GreetingSection />
       <TicketSection />
       <GallerySection />
-      <ContactSection />
       <PhotoGiftSection />
       <ClosingSection />
     </>

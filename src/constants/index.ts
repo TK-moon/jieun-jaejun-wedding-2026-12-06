@@ -9,31 +9,13 @@ export const WEDDING_INFO = {
     },
     code: 'JJ',
     order: '차남',
-    phone: '',
     parents: {
       father: {
         name: '전윤구',
-        phone: '',
-        account: {
-          bank: '',
-          number: '',
-          holder: '',
-        },
       },
       mother: {
         name: '이경아',
-        phone: '',
-        account: {
-          bank: '',
-          number: '',
-          holder: '',
-        },
       },
-    },
-    account: {
-      bank: '',
-      number: '',
-      holder: '',
     },
   },
   bride: {
@@ -44,26 +26,13 @@ export const WEDDING_INFO = {
     },
     code: 'JE',
     order: '장녀',
-    phone: '',
     parents: {
       father: {
         name: '김병회',
-        phone: '',
       },
       mother: {
         name: '강승아',
-        phone: '',
-        account: {
-          bank: '',
-          number: '',
-          holder: '',
-        },
       },
-    },
-    account: {
-      bank: '',
-      number: '',
-      holder: '',
     },
   },
   ceremony: dayjs.tz('2026-12-06 14:00', 'YYYY-MM-DD HH:mm', DEFAULT_TIME_ZONE).toDate(),
